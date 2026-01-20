@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flowchart Mental Health Online</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2bbbad;
+    }
+    .flow {
+      max-width: 700px;
+      margin: auto;
+    }
+    .box {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 15px 0;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .decision {
+      background: #e0f2f1;
+      border: 2px dashed #2bbbad;
+    }
+    .action {
+      background: #fff8e1;
+    }
+    .end {
+      background: #ffcdd2;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Flowchart Program Mental Health Berbasis Online</h1>
+
+<div class="flow">
+  <div class="box">Mulai</div>
+
+  <div class="box action">Akses Platform<br>Buka Aplikasi / Website</div>
+
+  <div class="box decision">Login / Registrasi</div>
+
+  <div class="box action">Self-Assessment<br>Mood, Stres, Kecemasan, Kualitas Tidur</div>
+
+  <div class="box action">Analisis Data</div>
+
+  <div class="box decision">Kondisi Mental Stabil?</div>
+
+  <div class="box action">YA → Edukasi & Reminder<br>Artikel, Relaksasi, Mood Check</div>
+
+  <div class="box action">TIDAK → Self-Care & Bantuan<br>Latihan, Journaling, Konselor Online</div>
+
+  <div class="box decision">Butuh Bantuan Profesional?</div>
+
+  <div class="box action">Hubungi Psikolog<br>Chat / Video Call</div>
+
+  <div class="box action">Simpan Riwayat</div>
+
+  <div class="box">Menu Utama</div>
+
+  <div class="box end">Logout → Selesai</div>
+</div>
+
+</body>
+</html>
